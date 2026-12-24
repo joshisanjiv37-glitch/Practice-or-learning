@@ -1,33 +1,22 @@
-# 1. Variable
-name = "Sanjiv"
-age = 20
-print("Name:", name)
-print("Age:", age)
+# GAME
+import random
 
-# 2. Math
-a = 10
-b = 5
-print("Sum:", a + b)
-print("Difference:", a - b)
+secret_number = random.randint(1, 100)
+attempt = 0
 
-# 3. If-else
-if age >= 18:
-    print("Adult")
-else:
-    print("Minor")
+print("=== Number Guessing Game ===")
+print("Guess a number between 1 and 100")
 
-# 4. List
-fruits = ["apple", "banana", "mango"]
-print(fruits[0])
-fruits.append("orange")
-print(fruits)
+while True:
+    guess = int(input("Enter your guess: "))
+    attempt += 1
 
-# 5. For loop
-for i in range(1, 6):
-    print(i)
-
-# 6. Function
-def square(n):
-    return n * n
-
-print("Square:", square(4))
+    if guess > secret_number:
+        print("Too high, try again")
+    elif guess < secret_number:
+        print("Too low, try again")
+    else:
+        print("Congratulations! You guessed correctly")
+        print("Secret number:", secret_number)
+        print("Total attempts:", attempt)
+        break

@@ -1,4 +1,6 @@
-a = int(input("Enter first number:"))
-b = int(input("second number:"))
-total = a + b
-print("sum, total")
+num = int(input("Enter a number: "))
+if num % 2 == 0:
+
+    print("even")
+else:
+    print("odd")

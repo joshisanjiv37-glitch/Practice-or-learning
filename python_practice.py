@@ -2,5 +2,5 @@ import numpy as np
 
      
 
-a = np.array([1, 2, 3])
-print(a * 10)                 
+a = np.array([100, 20, 70])
+print(a * 15)                 

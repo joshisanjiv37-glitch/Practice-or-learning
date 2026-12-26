@@ -1,7 +1,7 @@
-num = int(input("Enter a number:"))
-if num >=0:
-    print("positive")
-elif num <= 0:
-    print("Negative")
-else:
-    print("Zero")
+n = int(input("Enter n: "))
+result = 1
+
+for i in range(1, n + 1):
+    result = result * i
+
+print("Factorial:", result)

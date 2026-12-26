@@ -1,5 +1,8 @@
-word = input("Enter a word:")
-reversed_word= ""
-for letter in word:
-    reversed_word =letter +reversed_word
-    print(reversed_word)
+numbers =[3, 8, 12, 7, 10]
+count = 0
+for num in numbers:
+    if num % 2 == 0:
+        count= count + 1
+        print("Even numbers:", count)
+        
+

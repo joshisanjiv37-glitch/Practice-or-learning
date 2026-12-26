@@ -1,7 +1,5 @@
-n = int(input("Enter n: "))
-result = 1
-
-for i in range(1, n + 1):
-    result = result * i
-
-print("Factorial:", result)
+word = input("Enter a word:")
+reversed_word= ""
+for letter in word:
+    reversed_word =letter +reversed_word
+    print(reversed_word)

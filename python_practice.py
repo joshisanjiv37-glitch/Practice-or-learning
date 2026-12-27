@@ -1,2 +1,2 @@
-for i in range( 2, 21, 2):
-    print (i)
+number = input("Enter a number")
+print("Digits:",len(number))

@@ -1,5 +1,3 @@
-age = int(input("Enter a age:"))
-if age >= 18:
-    print("can vote")
-else:
-    print("cannot vot")
+coun= int(input("Enetr a counting:"))
+for i in range(20,0,-1):
+   print(i)

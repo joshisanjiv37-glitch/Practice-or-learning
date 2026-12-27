@@ -1,7 +1,9 @@
-numbers =[11, 77, 99, 66, 67]
-largest = numbers 
-for num in numbers:
-    if num > largest:
-        largest = num
-        print("largest", largest)
-
+marks=int(input("Enter a marks:"))
+if marks >= 80:
+    print("grade : A")
+elif marks >= 70:
+    print("grade: B")
+elif marks >= 50:
+    print("grade: C")
+else:
+    print("fail")

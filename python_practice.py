@@ -1,3 +1,5 @@
-coun= int(input("Enetr a counting:"))
-for i in range(20,0,-1):
-   print(i)
+number= [4, 9, 8, 5]
+total = 0
+for num in number :
+ total = total + num
+ print("sum:", total)

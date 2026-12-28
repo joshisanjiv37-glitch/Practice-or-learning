@@ -1,17 +1,18 @@
-a = float(input("First number: "))
-b = float(input("Second number: "))
-sign = input("Enter +, -, * or /: ")
-
-if sign == "+":
-    print(a + b)
-elif sign == "-":
-    print(a - b)
-elif sign == "*":
-    print(a * b)
-elif sign == "/":
-    if b != 0:
-        print(a / b)
-    else:
-        print("Cannot divide by zero")
+num1 = int(input("Enter a first number:"))
+num2 = int(input("Enter a second number:"))
+print("1. Addition")
+print("2. subtraction")
+print("3. division")
+print("4. multiplely")
+choice = input("choose an option")
+if choice == "1":
+    print("result", num1 + num2)
+elif choice == "2":
+    print("result", num1 - num2)
+elif choice == "3":
+    print("result", num1 / num2)
+elif choice =="4":
+    print("result", num1 * num2)
 else:
-    print("Invalid sign")
+    print("invalid choice")
+    

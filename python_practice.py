@@ -1,8 +1,8 @@
-word = input("enter a word:")
-letter= input("enter a letter")
-count = 0
-for ch in word:
-    if ch == letter:
-        count=count+1
-        print(count)
-        
+numbers = [1, 2, 2, 3, 1]
+unique = []
+
+for num in numbers:
+    if num not in unique:
+        unique.append(num)
+
+print(unique)   # [1, 2, 3]

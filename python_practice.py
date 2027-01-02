@@ -16,14 +16,24 @@
 # b = Book("Python", 500)
 # print(b)
 
-class Book:
-    def __init__(self, title, price):
-        self.title = title      
-        self.price = price      
+# class Book:
+#     def __init__(self, title, price):
+#         self.title = title      
+#         self.price = price      
 
-    def __str__(self):
-        return f"{self.title} costs {self.price}"
+#     def __str__(self):
+#         return f"{self.title} costs {self.price}"
 
 
-b = Book("Python", 500)
-print(b)                       
+# b = Book("Python", 500)
+# print(b)                       
+
+
+class money:
+    def __init(self, amount):
+        self.amount = amount
+        def __add__(self, other):
+            pass
+        total = money(100) + money(50)
+        print(total.amount)
+        

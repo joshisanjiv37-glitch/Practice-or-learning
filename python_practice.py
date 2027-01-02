@@ -8,10 +8,22 @@
 #         print(s)
 
 
+# class Book:
+#     def __init__(self, title, price):
+#         pass
+#     def __str__(self):
+#         pass
+# b = Book("Python", 500)
+# print(b)
+
 class Book:
     def __init__(self, title, price):
-        pass
+        self.title = title      
+        self.price = price      
+
     def __str__(self):
-        pass
+        return f"{self.title} costs {self.price}"
+
+
 b = Book("Python", 500)
-print(b)
+print(b)                       

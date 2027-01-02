@@ -1,9 +1,17 @@
-class student:
-    def __init__(self, name, marks):
-        self.name=name
-        self.marks=marks
-        def __str__(self):
-            return f"{self.name} got {self.marks}"
-        s = student("sanjiv", 80)
-        print(s)
-        
+# class student:
+#     def __init__(self, name, marks):
+#         self.name=name
+#         self.marks=marks
+#         def __str__(self):
+#             return f"{self.name} got {self.marks}"
+#         s = student("sanjiv", 80)
+#         print(s)
+
+
+class Book:
+    def __init__(self, title, price):
+        pass
+    def __str__(self):
+        pass
+b = Book("Python", 500)
+print(b)

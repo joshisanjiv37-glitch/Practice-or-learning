@@ -1,9 +1,9 @@
-secret =7
-guess = int(input("Guess the number: "))
-while guess!= secret:
-    if guess > secret:
-        print("too high")
-    else:
-        print("too low")
-        guess = int(input("guess again:"))
-        print("correct")
+class student:
+    def __init__(self, name, marks):
+        self.name=name
+        self.marks=marks
+        def __str__(self):
+            return f"{self.name} got {self.marks}"
+        s = student("sanjiv", 80)
+        print(s)
+        

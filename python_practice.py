@@ -37,12 +37,22 @@
 #         total = money(100) + money(50)
 #         print(total.amount)
 
-class Team:
-    def __init__(self, players):
-        self.players = players
-        def __len__(self):
-            return len(self.players)
-        t = Team(["sanjiv", "sita", "hari"])
-        print(len(t))
+# class Team:
+#     def __init__(self, players):
+#         self.players = players
+#         def __len__(self):
+#             return len(self.players)
+#         t = Team(["sanjiv", "sita", "hari"])
+#         print(len(t))
+
+
+class money:
+    def __init__(self, amount):
+        self.amount = amount
+        def __add__(self, other):
+            return money(self.amount + other.amount)
+        total = money(100) + money(50)
+        print(total.amount)
         
+
         
